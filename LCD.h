@@ -1,4 +1,3 @@
-
 #ifndef LCD_H
 #define LCD_H
 
@@ -130,5 +129,4 @@ void delay_lcd(unsigned int r1)
         /* Software delay */
     }
 }
-
 #endif

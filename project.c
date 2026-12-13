@@ -14,7 +14,7 @@ unsigned int decimal;
 
 char line[17];
 
-/* Read temperature sensor through ADC0.2 */
+/* Read the LM35 temperature sensor through ADC0.2 */
 unsigned int read_adc(void)
 {
     /* Clear START bits */
